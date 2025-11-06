@@ -1,0 +1,8 @@
+{
+    "host_name": "host123",
+    "device_id": "device456",
+    "device_type": "phone",
+    "method": "hard reset",
+    "error_message":"no network",
+    "input_type": "ticket"
+}
